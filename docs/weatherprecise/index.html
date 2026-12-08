@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to use WeatherPrecise</title>
+  <meta name="description" content="A step-by-step guide to the WeatherPrecise weather app: forecast, compass with sun and moon, alerts and widgets." />
+  <style>
+    :root { --bg: #f6f7fc; --card: #fff; --text: #1b2033; --muted: #5b6480; --accent: #2f6fd6; --edge: #e3e6f2; --tip: #eef3fd; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #070914; --card: #11152a; --text: #e8ecf8; --muted: #9aa3c0; --accent: #7fb0ff; --edge: #232846; --tip: #111d36; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 860px; margin: 0 auto; padding: 32px 16px 56px; }
+    h1 { font-size: 30px; line-height: 1.25; margin: 0 0 8px; }
+    h2 { font-size: 22px; line-height: 1.3; margin: 0 0 10px; }
+    h3 { font-size: 18px; margin: 22px 0 6px; }
+    p { margin: 0 0 12px; } ul, ol { margin: 0 0 12px; padding-left: 22px; } li { margin: 6px 0; }
+    a { color: var(--accent); }
+    .lead { font-size: 18px; color: var(--muted); margin-bottom: 24px; }
+    .card { background: var(--card); border: 1px solid var(--edge); border-radius: 18px; padding: 24px; margin: 0 0 20px; }
+    .step { display: grid; grid-template-columns: 1fr 260px; gap: 28px; align-items: start; }
+    .step img { width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--edge); display: block; }
+    .num { display: inline-block; min-width: 34px; padding: 2px 10px; margin-bottom: 8px; border-radius: 999px; background: var(--accent); color: var(--card); font-weight: 700; font-size: 15px; text-align: center; }
+    .tip { background: var(--tip); border-left: 4px solid var(--accent); border-radius: 8px; padding: 10px 14px; margin: 12px 0 0; }
+    .toc ol { columns: 2; column-gap: 32px; } .toc li { break-inside: avoid; }
+    b.ui { font-weight: 700; white-space: nowrap; }
+    footer { color: var(--muted); font-size: 15px; margin-top: 32px; }
+    @media (max-width: 640px) {
+      .step { grid-template-columns: 1fr; }
+      .step img { max-width: 300px; margin: 4px auto 0; }
+      .toc ol { columns: 1; }
+      h1 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>How to use WeatherPrecise</h1>
+  <p class="lead">WeatherPrecise shows the weather for where you are and for any place you add: the next hours, the next 10 days, a compass with the sun and moon, alerts and home-screen widgets. This guide shows you how to use it, one step at a time.</p>
+
+  <div class="card">
+    <h2>Before you start</h2>
+    <ul>
+      <li>You need an internet connection to get new forecasts. The last forecast stays on your phone, so you can still look at it offline.</li>
+      <li>You do not need an account. There is nothing to sign up for.</li>
+      <li>Location is optional. Without it, you can still search for any place by name.</li>
+      <li>Your places, alerts and settings stay on your phone.</li>
+      <li>The pictures in this guide show Drās in Ladakh, India.</li>
+    </ul>
+  </div>
+
+  <nav class="card toc" aria-label="Steps in this guide">
+    <h2>Steps</h2>
+    <ol>
+      <li><a href="#step-1">Open the app</a></li>
+      <li><a href="#step-2">Allow your location (optional)</a></li>
+      <li><a href="#step-3">Allow notifications (optional)</a></li>
+      <li><a href="#step-4">Add a place</a></li>
+      <li><a href="#step-5">The main screen and the compass</a></li>
+      <li><a href="#step-6">Hour by hour and the 10-day forecast</a></li>
+      <li><a href="#step-7">Air, sun, wind and more</a></li>
+      <li><a href="#step-8">Details for one card</a></li>
+      <li><a href="#step-9">Switch, rename and order places</a></li>
+      <li><a href="#step-10">Sunrise, sunset, rain and morning alerts</a></li>
+      <li><a href="#step-11">Set a temperature alert</a></li>
+      <li><a href="#step-12">Check that alerts are working</a></li>
+      <li><a href="#step-13">Choose cards and add widgets</a></li>
+      <li><a href="#step-14">Widgets on your home screen</a></li>
+      <li><a href="#step-15">Language, units and look</a></li>
+      <li><a href="#questions">Questions and answers</a></li>
+    </ol>
+  </nav>
+
+  <section class="card step" id="step-1">
+    <div>
+      <span class="num">1</span>
+      <h2>Open the app</h2>
+      <p>The first time you open WeatherPrecise, you see two buttons:</p>
+      <ul>
+        <li><b class="ui">Use my location</b> – shows the weather where you are now.</li>
+        <li><b class="ui">Search for a city</b> – type the name of any town, city or village.</li>
+      </ul>
+      <p>You only see this screen once. After that, the app opens straight on the weather.</p>
+    </div>
+    <img src="img/step-01.jpg" width="540" height="1200" loading="lazy" alt="The welcome screen. The title WeatherPrecise, the line 'Beautiful, honest weather. No ads. No tracking.', and two buttons: Use my location and Search for a city. Under them: 'Your location is only used to fetch the forecast.'" />
+  </section>
+
+  <section class="card step" id="step-2">
+    <div>
+      <span class="num">2</span>
+      <h2>Allow your location (optional)</h2>
+      <p>If you tapped <b class="ui">Use my location</b>, your phone asks if WeatherPrecise may use your location.</p>
+      <ul>
+        <li><b>Precise</b> gives the exact spot. <b>Approximate</b> gives your area. Both work.</li>
+        <li>Tap <b class="ui">While using the app</b>. The app never asks for your location in the background.</li>
+      </ul>
+      <p>Your location is used to get the forecast and to point the compass. It is not sent to the developer.</p>
+      <p class="tip">If you tap <b>Don't allow</b>, the app still works. Add places by name in step 4.</p>
+    </div>
+    <img src="img/step-02.jpg" width="540" height="1200" loading="lazy" alt="Android asks: Allow WeatherPrecise to access this device's location? It shows a choice between Precise and Approximate, and the buttons While using the app, Only this time and Don't allow." />
+  </section>
+
+  <section class="card step" id="step-3">
+    <div>
+      <span class="num">3</span>
+      <h2>Allow notifications (optional)</h2>
+      <p>The app then offers <b>Stay ahead of the weather</b>. Tap <b class="ui">Allow notifications</b> to get a heads-up before rain starts. Your phone asks once more. Tap <b>Allow</b>.</p>
+      <p>Tap <b class="ui">Not now</b> if you don't want alerts. You can turn them on later in <b>Settings</b>.</p>
+    </div>
+    <img src="img/step-03.jpg" width="540" height="1200" loading="lazy" alt="A panel over the weather titled 'Stay ahead of the weather'. It says you can get a heads-up before rain starts and choose sunrise, sunset or temperature alerts in Settings. Buttons: Allow notifications and Not now." />
+  </section>
+
+  <section class="card step" id="step-4">
+    <div>
+      <span class="num">4</span>
+      <h2>Add a place</h2>
+      <p>Tap the list button at the top left to open <b>Locations</b>.</p>
+      <p>Type a place in <b>Search for a city</b>, for example <b>Dras</b>. Tap the right result to add it.</p>
+      <p>While the app looks, you see <b>Searching</b> with a spinning circle. Small towns and villages can take a few seconds.</p>
+      <p class="tip">Several places can have the same name. Check the line under each result, which shows the district, state and country.</p>
+    </div>
+    <img src="img/step-04.jpg" width="540" height="1200" loading="lazy" alt="Locations with 'Dras' typed in the search box. The results list Drās, Kargil, Ladakh, India, and other places with similar names, each with its region and country." />
+  </section>
+
+  <section class="card step" id="step-5">
+    <div>
+      <span class="num">5</span>
+      <h2>The main screen and the compass</h2>
+      <p>At the top is the place name. In the middle of the compass you see the temperature now, the sky and today's high (H) and low (L).</p>
+      <p>The compass turns as you turn your phone. Hold the phone flat:</p>
+      <ul>
+        <li>The <b>sun</b> and <b>moon</b> markers show where they are in the sky right now, at the place you are looking at.</li>
+        <li>Under the compass you see when the sun and moon rise or set there, and in which direction.</li>
+      </ul>
+      <p>To see another place, swipe left or right, or pick it in <b>Locations</b>.</p>
+      <p class="tip">If the app says <b>Compass needs calibrating</b>, move your phone in a figure 8 a few times. Stay away from metal and magnets, such as a magnetic phone case.</p>
+    </div>
+    <img src="img/step-05.jpg" width="540" height="1200" loading="lazy" alt="The main screen for Drās, Kargil, Ladakh. Inside a compass: minus 15 degrees, partly cloudy, high minus 5, low minus 17. The compass with sun and moon markers on its ring. Under it: Sunrise 7:22 AM, 117 degrees east-southeast, and Moonrise 7:44 AM, 124 degrees southeast." />
+  </section>
+
+  <section class="card step" id="step-6">
+    <div>
+      <span class="num">6</span>
+      <h2>Hour by hour and the 10-day forecast</h2>
+      <p>Scroll down to see the next hours and the next 10 days.</p>
+      <p><b>Touch and hold</b> the hourly strip, then slide your finger left or right. The line at the top shows that hour in detail: the sky, the temperature, how it feels, the chance of rain and the wind.</p>
+      <p>In <b>10-day forecast</b>, the bar for each day goes from its low to its high. The small number under a rain or snow icon is the chance of rain or snow.</p>
+    </div>
+    <img src="img/step-06.jpg" width="540" height="1200" loading="lazy" alt="A finger is held on 3 AM in the hourly strip. The line above shows: 3:00 AM, Partly cloudy, minus 15 degrees, feels like minus 19, rain 0 percent, wind 2 kilometres per hour. Below is the 10-day forecast with a low and a high for each day." />
+  </section>
+
+  <section class="card step" id="step-7">
+    <div>
+      <span class="num">7</span>
+      <h2>Air, sun, wind and more</h2>
+      <p>Further down are cards for <b>Air quality</b>, <b>UV index</b>, <b>Sunrise</b>, <b>Wind</b>, <b>Precipitation</b>, <b>Feels like</b>, <b>Humidity</b>, <b>Visibility</b>, <b>Pressure</b> and <b>Moon</b>.</p>
+      <p>Each card gives the number and a short sentence that explains it, for example "Calm" for the wind.</p>
+    </div>
+    <img src="img/step-07.jpg" width="540" height="1200" loading="lazy" alt="Cards on the main screen: Air quality 71, Moderate, with a coloured bar; UV index 0, Low; Sunrise 7:21 AM and Sunset 5:16 PM; Wind 2 kilometres per hour on a small compass; Precipitation 0.8 millimetres in the next 24 hours; Feels like minus 19; Humidity 67 percent." />
+  </section>
+
+  <section class="card step" id="step-8">
+    <div>
+      <span class="num">8</span>
+      <h2>Details for one card</h2>
+      <p>Tap a card, for example <b class="ui">Wind</b>, to open its details. You see a chart for the next 48 hours and a short explanation of what the numbers mean.</p>
+      <p>Tap <b class="ui">×</b> or swipe down to close it.</p>
+    </div>
+    <img src="img/step-08.jpg" width="540" height="1200" loading="lazy" alt="Wind details: 2 kilometres per hour, gusts 7, from the north-northeast. A chart shows wind and gusts for the next 48 hours. Below is 'About wind', which explains wind speed and gusts." />
+  </section>
+
+  <section class="card step" id="step-9">
+    <div>
+      <span class="num">9</span>
+      <h2>Switch, rename and order places</h2>
+      <p>In <b>Locations</b> you see all your places with the temperature now and today's high and low. Tap one to open it.</p>
+      <p><b>My location</b> is always first and follows where you are.</p>
+      <p>Tap <b class="ui">Edit</b> to:</p>
+      <ul>
+        <li>rename a place with the pencil button,</li>
+        <li>move it up or down with the arrows,</li>
+        <li>remove it with the bin button.</li>
+      </ul>
+    </div>
+    <img src="img/step-09.jpg" width="540" height="1200" loading="lazy" alt="Locations with two places: My location, minus 15 degrees, partly cloudy; and Drās, Kargil, Ladakh, minus 15 degrees, partly cloudy. The Edit button is at the top right." />
+  </section>
+
+  <section class="card step" id="step-10">
+    <div>
+      <span class="num">10</span>
+      <h2>Sunrise, sunset, rain and morning alerts</h2>
+      <p>Tap the sliders button at the top right to open <b>Settings</b>. Turn on the alerts you want:</p>
+      <ul>
+        <li><b>Sunrise</b> and <b>Sunset</b> – choose <b class="ui">At the time</b>, <b class="ui">15 min before</b> or <b class="ui">30 min before</b>.</li>
+        <li><b>Rain starting soon</b> – a heads-up shortly before rain starts.</li>
+        <li><b>Morning briefing</b> – today's high and low, rain and air quality, once a day.</li>
+      </ul>
+      <p>These alerts are for your first place. To use the place you are looking at, tap <b class="ui">Use … instead</b>. Tap <b class="ui">Send a preview</b> to see what the alert looks like.</p>
+      <p class="tip"><b>Quiet hours</b> lets alerts arrive without sound or vibration, for example at night.</p>
+    </div>
+    <img src="img/step-10.jpg" width="540" height="1200" loading="lazy" alt="Settings, Sunrise and sunset alerts. Sunrise is on, with When set to 15 min before. Sunset is off. Buttons: Use Drās instead and Send a preview. Under Rain and morning briefing, Rain starting soon is on and Morning briefing is off." />
+  </section>
+
+  <section class="card step" id="step-11">
+    <div>
+      <span class="num">11</span>
+      <h2>Set a temperature alert</h2>
+      <p>In <b>Settings</b>, under <b>Temperature alerts</b>, tap <b class="ui">+ Add a temperature alert</b>. Then choose:</p>
+      <ul>
+        <li><b>Place</b> – which place to watch.</li>
+        <li><b>Alert me when it</b> – <b class="ui">Drops to</b> or <b class="ui">Rises to</b>.</li>
+        <li>The temperature – tap <b class="ui">−</b> or <b class="ui">+</b>.</li>
+        <li><b>Temperature</b> – the <b>Actual</b> temperature or how it <b>Feels like</b>.</li>
+        <li><b>Repeat</b> – <b class="ui">Once</b>, or <b class="ui">Every time</b> it happens (at most every 3 hours).</li>
+      </ul>
+      <p>Tap <b class="ui">Save alert</b>.</p>
+    </div>
+    <img src="img/step-11.jpg" width="540" height="1200" loading="lazy" alt="Temperature alert. Place: Drās is selected. Alert me when it: Drops to. The temperature is minus 18 degrees with minus and plus buttons. Temperature: Actual. Repeat: Every time. A note says it is now minus 15 in Drās. A Save alert button is at the bottom." />
+  </section>
+
+  <section class="card step" id="step-12">
+    <div>
+      <span class="num">12</span>
+      <h2>Check that alerts are working</h2>
+      <p>Your temperature alerts are listed under <b>Temperature alerts</b>, with the temperature now. Use the switch to pause an alert, or the bin button to delete it.</p>
+      <p>Under <b>Alert status</b> you should see <b>Alerts are working</b>. Tap <b class="ui">Send a test alert</b> to check.</p>
+      <p>If you see a problem instead, such as <b>Notifications are off</b> or <b>Alarms &amp; reminders are off</b>, tap <b class="ui">Fix</b>. The app opens the right page in your phone's settings. Turn the setting on and come back.</p>
+    </div>
+    <img src="img/step-12.jpg" width="540" height="1200" loading="lazy" alt="Settings. Under Temperature alerts: 'Drās drops to minus 18 degrees, every time', watching, minus 15 just now, with an on switch and a bin button. Under Alert status: a green tick and 'Alerts are working. They arrive even when the app is closed.', and a Send a test alert button." />
+  </section>
+
+  <section class="card step" id="step-13">
+    <div>
+      <span class="num">13</span>
+      <h2>Choose cards and add widgets</h2>
+      <p>Under <b>Home screen</b> in <b>Settings</b>:</p>
+      <ul>
+        <li><b class="ui">Choose and order cards</b> – hide cards you don't need and put what you check most at the top.</li>
+        <li><b>Home-screen widgets</b> – tap <b class="ui">Now</b> (small) or <b class="ui">Hourly</b> (wide). Your phone asks where to place it. Tap <b>Add to home screen</b>.</li>
+        <li><b>Main temperature</b> – show the <b>Actual</b> temperature or <b>Feels like</b> at the top.</li>
+        <li><b>Open the app with</b> – the <b>Last viewed</b> place, your <b>First place</b> or <b>My location</b>.</li>
+      </ul>
+      <p class="tip">If your phone can't add the widget from the app, long-press your home screen, tap <b>Widgets</b> and find WeatherPrecise.</p>
+    </div>
+    <img src="img/step-13.jpg" width="540" height="1200" loading="lazy" alt="Settings, Home screen: Choose and order cards; Home-screen widgets with two buttons, Now and Hourly; Main temperature: Actual or Feels like; Open the app with: Last viewed, First place or My location. Below is the Appearance section." />
+  </section>
+
+  <section class="card step" id="step-14">
+    <div>
+      <span class="num">14</span>
+      <h2>Widgets on your home screen</h2>
+      <p>The widgets show the place you last looked at in the app, with the temperature, the sky and today's high and low. The wide widget also shows the next 5 hours.</p>
+      <p>Tap a widget to open the app. Tap the small <b class="ui">↻</b> arrow in its corner to refresh it.</p>
+    </div>
+    <img src="img/step-14.jpg" width="540" height="1200" loading="lazy" alt="An Android home screen with two WeatherPrecise widgets for Drās. The small one shows minus 15 degrees, partly cloudy, high minus 5, low minus 17. The wide one also shows the temperature for the next five hours. Each has a refresh arrow." />
+  </section>
+
+  <section class="card step" id="step-15">
+    <div>
+      <span class="num">15</span>
+      <h2>Language, units and look</h2>
+      <p>At the top of <b>Settings</b>:</p>
+      <ul>
+        <li><b>Language</b> – <b>Auto</b> (your phone's language), <b>English</b>, <b>हिन्दी</b> or <b>मराठी</b>.</li>
+        <li><b>Units</b> – °C or °F, wind speed, pressure, rain and the 12-hour or 24-hour clock.</li>
+      </ul>
+      <p>Further down:</p>
+      <ul>
+        <li><b>Appearance</b> – a light or dark theme and how the sky in the background moves.</li>
+        <li><b>Readability</b> – <b>Text size</b> (Default, Large, Extra large) and <b>High contrast</b>.</li>
+      </ul>
+      <p class="tip">If the app feels slow on an older phone, choose a simpler <b>Background</b> under <b>Appearance</b>.</p>
+    </div>
+    <img src="img/step-15.jpg" width="540" height="1200" loading="lazy" alt="The top of Settings. Language: Auto, English, Hindi, Marathi. Units: Temperature in Celsius or Fahrenheit; Wind speed in kilometres per hour, miles per hour, metres per second or knots; Pressure; Precipitation; Time format: Auto, 12-hour or 24-hour." />
+  </section>
+
+  <section class="card" id="questions">
+    <h2>Questions and answers</h2>
+
+    <h3>My alerts come late, or not at all.</h3>
+    <ul>
+      <li>Open <b>Settings → Alert status</b>. If it doesn't say <b>Alerts are working</b>, tap <b class="ui">Fix</b>.</li>
+      <li>Allow <b>Alarms &amp; reminders</b> for WeatherPrecise. Without it, alerts can arrive up to an hour late.</li>
+      <li>Some phones stop apps in the background to save battery. If the app says <b>Your phone paused an alert</b>, tap <b class="ui">Fix</b> and allow WeatherPrecise to run in the background.</li>
+      <li>Temperature alerts are checked every few hours while the temperature is far from your limit, and every 15 to 30 minutes as it gets close.</li>
+    </ul>
+
+    <h3>The compass asks me to move my phone in a figure 8.</h3>
+    <p>Your phone's compass needs calibrating. Move the phone in a figure 8 in the air a few times. Keep it away from metal, magnets and magnetic cases. If the app says <b>Metal or a magnet nearby</b>, move away from it.</p>
+
+    <h3>The search can't find my village.</h3>
+    <p>Wait a few seconds: small places can take longer. Try another spelling, or the name of the nearest town. You can also tap <b class="ui">Use my location</b> when you are there.</p>
+
+    <h3>Why does "My location" show a different name from my town?</h3>
+    <p>The name comes from a map service and is the nearest named place to your phone. The weather is still for your exact position. You can rename it in <b>Locations → Edit</b>.</p>
+
+    <h3>Does the app work offline?</h3>
+    <p>Yes. It shows the last forecast it got. Sunrise and sunset alerts are calculated on your phone, so they also work offline. To get a new forecast, connect to the internet.</p>
+
+    <h3>Where does my location go?</h3>
+    <p>Only the coordinates are sent, to get the forecast and the place name from the weather and map services. Nothing is sent to the developer. The app has no account, no ads and no tracking. Read the <a href="../../weatherprecise/">privacy policy</a> for details.</p>
+
+    <h3>How do I delete my data?</h3>
+    <p>In <b>Settings → Privacy</b>, tap <b class="ui">Delete all data on this phone</b>, then tap again to confirm. This removes your places, alerts and settings. Uninstalling the app also removes everything.</p>
+
+    <h3>What is the coffee cup button?</h3>
+    <p>It is an optional tip for the developer through your own UPI app. It goes entirely to the developer and doesn't unlock anything. Every feature works the same without it.</p>
+
+    <h3>Where does the weather come from?</h3>
+    <p>Forecasts and air quality come from <a href="https://open-meteo.com/">Open-Meteo</a>, which combines national weather services.</p>
+
+    <h3>I still need help.</h3>
+    <p>Email <a href="mailto:meetshubhamsaroj@gmail.com">meetshubhamsaroj@gmail.com</a>. Please say which step you are on, and your phone's make and model.</p>
+  </section>
+
+  <footer>WeatherPrecise · Developer: Shubham Harilal Saroj · <a href="../../weatherprecise/">Privacy policy</a></footer>
+</main>
+</body>
+</html>

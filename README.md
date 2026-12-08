@@ -12,3 +12,4 @@ Privacy policies and help guides for my apps, published with GitHub Pages.
 | App | Guide |
 |---|---|
 | My Job Hunter | https://shubhamsaroj.github.io/privacy-policies/docs/my-job-hunter/ |
+| WeatherPrecise | https://shubhamsaroj.github.io/privacy-policies/docs/weatherprecise/ |
