@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to use Me Time</title>
+  <meta name="description" content="A step-by-step guide to Me Time: take chosen apps offline for a while, watch them hit the firewall live, and see your history." />
+  <style>
+    :root { --bg: #f7f5fd; --card: #fff; --text: #1c1a24; --muted: #59536a; --accent: #5546d6; --edge: #e6e1f2; --tip: #efecfd; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0d0b13; --card: #1a1822; --text: #e6e1ee; --muted: #a9a3ba; --accent: #c6bfff; --edge: #2c2938; --tip: #221f35; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 860px; margin: 0 auto; padding: 32px 16px 56px; }
+    h1 { font-size: 30px; line-height: 1.25; margin: 0 0 8px; }
+    h2 { font-size: 22px; line-height: 1.3; margin: 0 0 10px; }
+    h3 { font-size: 18px; margin: 22px 0 6px; }
+    p { margin: 0 0 12px; } ul, ol { margin: 0 0 12px; padding-left: 22px; } li { margin: 6px 0; }
+    a { color: var(--accent); }
+    .lead { font-size: 18px; color: var(--muted); margin-bottom: 24px; }
+    .card { background: var(--card); border: 1px solid var(--edge); border-radius: 18px; padding: 24px; margin: 0 0 20px; }
+    .step { display: grid; grid-template-columns: 1fr 260px; gap: 28px; align-items: start; }
+    .step img { width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--edge); display: block; }
+    .num { display: inline-block; min-width: 34px; padding: 2px 10px; margin-bottom: 8px; border-radius: 999px; background: var(--accent); color: var(--card); font-weight: 700; font-size: 15px; text-align: center; }
+    .tip { background: var(--tip); border-left: 4px solid var(--accent); border-radius: 8px; padding: 10px 14px; margin: 12px 0 0; }
+    .toc ol { columns: 2; column-gap: 32px; } .toc li { break-inside: avoid; }
+    b.ui { font-weight: 700; white-space: nowrap; }
+    footer { color: var(--muted); font-size: 15px; margin-top: 32px; }
+    @media (max-width: 640px) {
+      .step { grid-template-columns: 1fr; }
+      .step img { max-width: 300px; margin: 4px auto 0; }
+      .toc ol { columns: 1; }
+      h1 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>How to use Me Time</h1>
+  <p class="lead">Me Time takes the apps you choose offline for as long as you choose. Everything else on your phone keeps working. This guide shows you how, one step at a time.</p>
+
+  <div class="card">
+    <h2>Before you start</h2>
+    <ul>
+      <li>You need Android 10 or newer.</li>
+      <li>You do not need an account. There is nothing to sign up for.</li>
+      <li>Me Time uses Android's VPN feature to take apps offline. It stays on your phone and connects to no server. If you already use another VPN app, turn it off first: Android allows only one VPN at a time.</li>
+      <li>Everything you set up stays on your phone.</li>
+      <li>The pictures in this guide take Chrome, YouTube and YouTube Music offline.</li>
+    </ul>
+  </div>
+
+  <nav class="card toc" aria-label="Steps in this guide">
+    <h2>Steps</h2>
+    <ol>
+      <li><a href="#step-1">Open the app</a></li>
+      <li><a href="#step-2">Choose the apps to take offline</a></li>
+      <li><a href="#step-3">Choose how long, and start</a></li>
+      <li><a href="#step-4">Agree to how Me Time works (first time only)</a></li>
+      <li><a href="#step-5">Allow the VPN connection (first time only)</a></li>
+      <li><a href="#step-6">Me Time is on</a></li>
+      <li><a href="#step-7">The notification: +15 min or end</a></li>
+      <li><a href="#step-8">Watch it live</a></li>
+      <li><a href="#step-9">Save a group of apps (Pro)</a></li>
+      <li><a href="#step-10">Start from Quick Settings (Pro)</a></li>
+      <li><a href="#step-11">Your history</a></li>
+      <li><a href="#questions">Questions and answers</a></li>
+    </ol>
+  </nav>
+
+  <section class="card step" id="step-1">
+    <div>
+      <span class="num">1</span>
+      <h2>Open the app</h2>
+      <p>The first time you open Me Time, no apps are chosen yet. Tap <b class="ui">Choose apps</b>.</p>
+      <p>At the bottom are three tabs: <b>Me Time</b> (start and stop), <b>Live</b> (watch blocked apps) and <b>History</b>.</p>
+      <p>The <b class="ui">ⓘ</b> button at the top right opens <b>About and help</b>. The coffee cup next to it is an optional tip for the developer.</p>
+      <p class="tip">Me Time is free. The free version takes up to 2 apps offline for up to 1 hour at a time. <b>Me Time Pro</b> is a one-time purchase that removes these limits and adds saved groups, the Quick Settings tile and full history. Things marked <b>Pro</b> in the app open the Pro offer. Some pictures in this guide show Pro.</p>
+    </div>
+    <img src="img/step-01.jpg" width="540" height="1200" loading="lazy" alt="The Me Time screen. 'Take a break from the internet, one app at a time.' A card 'Apps to take offline' with a Choose apps button. Below: 'For how long?' with 15 min, 30 min and 1 h, then 2 h, 4 h and Until I stop marked Pro, and Custom. A Start Me Time button that is not active yet. At the top right: a coffee cup and an info button. Tabs at the bottom: Me Time, Live, History." />
+  </section>
+
+  <section class="card step" id="step-2">
+    <div>
+      <span class="num">2</span>
+      <h2>Choose the apps to take offline</h2>
+      <p>Tick the apps that distract you. To find an app quickly, type its name in <b>Search apps</b>.</p>
+      <p>Tap <b class="ui">Done</b>. The button shows how many apps you picked. The free version takes up to 2 apps; with Pro you can pick as many as you like.</p>
+      <p class="tip">Only the apps you tick go offline. Calls, messages in other apps, maps, banking and everything else keep working.</p>
+    </div>
+    <img src="img/step-02.jpg" width="540" height="1200" loading="lazy" alt="Choose apps: a search box and a list of apps with check boxes. Chrome, YouTube and YouTube Music are ticked (more than 2 apps needs Pro). At the bottom: Done · 3 apps." />
+  </section>
+
+  <section class="card step" id="step-3">
+    <div>
+      <span class="num">3</span>
+      <h2>Choose how long, and start</h2>
+      <p>Under <b>For how long?</b> pick <b class="ui">15 min</b>, <b class="ui">30 min</b>, <b class="ui">1 h</b>, <b class="ui">2 h</b>, <b class="ui">4 h</b> or <b class="ui">Until I stop</b>. <b class="ui">Custom…</b> lets you pick your own length. Free sessions last up to 1 hour; with Pro, choose 2 h, 4 h, <b class="ui">Until I stop</b>, or a custom length up to 12 hours.</p>
+      <p>The line under the button tells you exactly what will happen. Tap <b class="ui">Start Me Time</b>.</p>
+    </div>
+    <img src="img/step-03.jpg" width="540" height="1200" loading="lazy" alt="The Me Time screen with Chrome and YouTube chosen, shown as icons. 'For how long?' with 1 h selected; 2 h, 4 h and Until I stop are marked Pro. The Start Me Time button, and under it: 'Chrome and YouTube won't be able to use the internet for 1 h. Everything else works as usual.'" />
+  </section>
+
+  <section class="card step" id="step-4">
+    <div>
+      <span class="num">4</span>
+      <h2>Agree to how Me Time works (first time only)</h2>
+      <p>The first time, Me Time explains how it works:</p>
+      <ul>
+        <li>Only the apps you pick go through Me Time's VPN. Their traffic is stopped on your phone and is never sent to a server.</li>
+        <li>To show you what was blocked, it sees which app tried to connect and the address it asked for. This never leaves your phone.</li>
+      </ul>
+      <p>Tap <b class="ui">I agree</b> to continue, or <b class="ui">Not now</b> to go back.</p>
+    </div>
+    <img src="img/step-04.jpg" width="540" height="1200" loading="lazy" alt="A dialog titled 'Before you start' that explains Me Time uses Android's VPN feature, that only the chosen apps go through it, that their traffic is stopped on the phone and never sent to a server, and what Me Time sees. Buttons: Not now and I agree." />
+  </section>
+
+  <section class="card step" id="step-5">
+    <div>
+      <span class="num">5</span>
+      <h2>Allow the VPN connection (first time only)</h2>
+      <p>Android then asks if Me Time may set up a VPN connection. Tap <b class="ui">OK</b>.</p>
+      <p>Android's wording is the same for every VPN app. Me Time's VPN stays on your phone and only carries the apps you chose.</p>
+      <p class="tip">If Android first asks whether Me Time may send notifications, tap <b>Allow</b> to see the countdown and the End button in your notifications. Me Time works either way.</p>
+    </div>
+    <img src="img/step-05.jpg" width="540" height="1200" loading="lazy" alt="Android's Connection request dialog: Me Time wants to set up a VPN connection. A key icon appears at the top of your screen when VPN is active. Buttons: Cancel and OK." />
+  </section>
+
+  <section class="card step" id="step-6">
+    <div>
+      <span class="num">6</span>
+      <h2>Me Time is on</h2>
+      <p>A ring counts down the time left. Under it you see which apps are offline and how many times they tried to go online.</p>
+      <ul>
+        <li><b class="ui">+15 min</b> adds 15 minutes.</li>
+        <li><b class="ui">Change apps</b> lets you add or remove apps without stopping.</li>
+        <li><b class="ui">End Me Time</b> gives the apps their internet back. You are asked to confirm.</li>
+      </ul>
+      <p>A small key icon shows at the top of your screen while Me Time is on. That's normal for apps that use Android's VPN feature.</p>
+      <p class="tip">You can still open the offline apps. They act as if your phone has no internet.</p>
+    </div>
+    <img src="img/step-06.jpg" width="540" height="1200" loading="lazy" alt="Me Time is on. A ring with 59 minutes left. 'Chrome, YouTube and 1 more are offline. Everything else works as usual.' The three app icons. A card with the number of tries blocked and 'See live'. Buttons: +15 min, Change apps and End Me Time." />
+  </section>
+
+  <section class="card step" id="step-7">
+    <div>
+      <span class="num">7</span>
+      <h2>The notification: +15 min or end</h2>
+      <p>Swipe down from the top of your screen. The Me Time notification shows the time left, which apps are offline and how many tries were blocked.</p>
+      <p>Tap <b class="ui">+15 min</b> or <b class="ui">End Me Time</b> right there, without opening the app.</p>
+      <p>When the time is up, Me Time ends by itself and the apps are back online.</p>
+    </div>
+    <img src="img/step-07.jpg" width="540" height="1200" loading="lazy" alt="The notification shade with the Me Time notification: the time left, 'Chrome, YouTube and 1 more are offline', the number of tries blocked, and the buttons +15 min and End Me Time." />
+  </section>
+
+  <section class="card step" id="step-8">
+    <div>
+      <span class="num">8</span>
+      <h2>Watch it live</h2>
+      <p>Open the <b class="ui">Live</b> tab to see what happens on your phone right now:</p>
+      <ul>
+        <li>On the left are your offline apps. Each time one of them tries to reach the internet, a <b>red dot</b> flies out, hits the <b>firewall</b> and stops. The name of the server it wanted appears next to the wall.</li>
+        <li>At the bottom, <b>Other apps</b> send <b>green dots</b> through the open gate to the <b>internet</b>. Their traffic is not touched.</li>
+        <li>Under the picture: blocked tries per second, the totals, which apps tried most, and a <b>Live log</b>.</li>
+      </ul>
+      <p class="tip">Everything in this view is real: each red dot is an actual connection attempt that was stopped. The log is kept only while the app is open and is never saved.</p>
+    </div>
+    <img src="img/step-08.jpg" width="540" height="1200" loading="lazy" alt="The Live tab. A dark panel: the offline apps' icons on the left, a honeycomb firewall in the middle lit up red where blocked tries hit it, with server names next to it, and a globe labelled Internet on the right with download and upload speeds. Below: counts of tries blocked, tries in the last minute and apps offline." />
+  </section>
+
+  <section class="card step" id="step-9">
+    <div>
+      <span class="num">9</span>
+      <h2>Save a group of apps (Pro)</h2>
+      <p>If you often take the same apps offline, save them as a group. On the <b>Me Time</b> screen, under <b>Saved groups</b>, tap <b class="ui">Save these apps</b>, type a name such as <b>Social</b>, and tap <b class="ui">Save</b>.</p>
+      <p>Next time, tap the group to choose all its apps at once. To delete a group, press and hold it.</p>
+    </div>
+    <img src="img/step-09.jpg" width="540" height="1200" loading="lazy" alt="A dialog titled 'Save these apps': 'Give this group a name, like Social, Games or Work.' The name Video is typed in the Name box. Buttons: Cancel and Save." />
+  </section>
+
+  <section class="card step" id="step-10">
+    <div>
+      <span class="num">10</span>
+      <h2>Start from Quick Settings (Pro)</h2>
+      <p>Add the <b>Me Time</b> tile to Quick Settings: swipe down twice from the top of your screen, tap the pencil button, and drag <b>Me Time</b> into your tiles.</p>
+      <p>Tap the tile to start Me Time with the apps and length you used last time. Tap it again to end it. While it's on, the tile shows how many apps are offline.</p>
+    </div>
+    <img src="img/step-10.jpg" width="540" height="1200" loading="lazy" alt="Android's Quick Settings with the Me Time tile switched on, showing '3 offline', next to the Internet, Bluetooth and Flashlight tiles." />
+  </section>
+
+  <section class="card step" id="step-11">
+    <div>
+      <span class="num">11</span>
+      <h2>Your history</h2>
+      <p>The <b class="ui">History</b> tab shows:</p>
+      <ul>
+        <li>your Me Time today and how many tries were blocked today,</li>
+        <li>a bar for each of the last 7 days,</li>
+        <li>the apps that tried to go online most,</li>
+        <li>your recent sessions.</li>
+      </ul>
+      <p>The free version shows today; the last 7 days, the apps that tried most and past sessions are part of Pro. Your history is kept either way.</p>
+      <p>To delete it all, tap <b class="ui">Clear history</b> at the bottom. This works with or without Pro.</p>
+    </div>
+    <img src="img/step-11.jpg" width="540" height="1200" loading="lazy" alt="The History tab: Me Time today and tries blocked today, a bar chart of the last 7 days with a bar for today, the apps that tried most with their counts, and recent sessions with their times." />
+  </section>
+
+  <section class="card" id="questions">
+    <h2>Questions and answers</h2>
+
+    <h3>I still get notifications from an offline app.</h3>
+    <p>Many apps receive notifications through Google's notification service, which belongs to your phone and isn't taken offline. You may see a notification, but the app can't load anything new until Me Time ends.</p>
+
+    <h3>An offline app still shows old posts or videos.</h3>
+    <p>Apps keep some things they loaded earlier. They can show those, but they can't load anything new.</p>
+
+    <h3>Me Time stopped by itself before the time was up.</h3>
+    <ul>
+      <li>Another VPN app was turned on. Android allows one VPN at a time, so it stopped Me Time. You'll see a message saying so.</li>
+      <li>The VPN was switched off in Android settings.</li>
+      <li>Some phones close apps to save battery. If this keeps happening, allow Me Time to run in the background: <b>Settings → Apps → Me Time → Battery → Unrestricted</b>.</li>
+    </ul>
+
+    <h3>Why does Android say Me Time can "monitor network traffic"?</h3>
+    <p>Android shows the same warning for every app that uses its VPN feature. Me Time only carries the apps you chose, stops their traffic on your phone, and never sends anything anywhere. It doesn't even have permission to use the internet itself.</p>
+
+    <h3>What happens if my phone restarts during Me Time?</h3>
+    <p>Me Time starts again on its own and keeps the apps offline until the end time you chose.</p>
+
+    <h3>Where does my data go?</h3>
+    <p>Nowhere. Your apps, groups and history stay on your phone. History keeps only how long each session lasted and how many times each app tried to go online. Read the <a href="../../me-time/">privacy policy</a> for details.</p>
+
+    <h3>How do I delete my data?</h3>
+    <p>In <b>History</b>, tap <b class="ui">Clear history</b>. Uninstalling the app removes everything.</p>
+
+    <h3>Does it work on my phone?</h3>
+    <p>Me Time needs Android 10 or newer.</p>
+
+    <h3>What is Me Time Pro?</h3>
+    <p>A one-time purchase through Google Play: pay once, keep it forever, no subscription. It lets you take any number of apps offline for any length, use +15 min as often as you like, save groups of apps, start from Quick Settings, and see your full history.</p>
+
+    <h3>I bought Pro. How do I get it on a new phone?</h3>
+    <p>Sign in to Google Play with the same Google account and install Me Time. Pro turns on by itself when you open the app. If you paid with UPI and the payment is still processing, Pro turns on once it's done.</p>
+
+    <h3>What is the coffee cup at the top?</h3>
+    <p>It's an optional tip for the developer, paid with any UPI app. It doesn't unlock anything, not even Pro. Pro is only sold through Google Play.</p>
+
+    <h3>I still need help.</h3>
+    <p>Email <a href="mailto:meetshubhamsaroj@gmail.com">meetshubhamsaroj@gmail.com</a>. Please say which step you are on, and your phone's make and model.</p>
+  </section>
+
+  <footer>Me Time · Developer: Shubham Harilal Saroj · <a href="../../me-time/">Privacy policy</a></footer>
+</main>
+</body>
+</html>
