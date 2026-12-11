@@ -24,6 +24,10 @@
     .tip { background: var(--tip); border-left: 4px solid var(--accent); border-radius: 8px; padding: 10px 14px; margin: 12px 0 0; }
     .toc ol { columns: 2; column-gap: 32px; } .toc li { break-inside: avoid; }
     b.ui { font-weight: 700; white-space: nowrap; }
+    .legend { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 14px; }
+    .legend li { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: center; margin: 0; }
+    .legend svg { width: 64px; height: 64px; display: block; background: #1a2140; border-radius: 14px; }
+    .legend .t { display: block; font-weight: 700; }
     footer { color: var(--muted); font-size: 15px; margin-top: 32px; }
     @media (max-width: 640px) {
       .step { grid-template-columns: 1fr; }
@@ -129,13 +133,27 @@
       <p>At the top is the place name. In the middle of the compass you see the temperature now, the sky and today's high (H) and low (L).</p>
       <p>The compass turns as you turn your phone. Hold the phone flat:</p>
       <ul>
-        <li>The <b>sun</b> and <b>moon</b> markers show where they are in the sky right now, at the place you are looking at.</li>
+        <li>The <b>sun</b> and <b>moon</b> markers show where they are in the sky right now, at the place you are looking at. A glowing marker is in the sky now; a dotted one is below the horizon. <a href="#compass-symbols">What every symbol means</a></li>
         <li>Under the compass you see when the sun and moon rise or set there, and in which direction.</li>
       </ul>
       <p>To see another place, swipe left or right, or pick it in <b>Locations</b>.</p>
       <p class="tip">If the app says <b>Compass needs calibrating</b>, move your phone in a figure 8 a few times. Stay away from metal and magnets, such as a magnetic phone case.</p>
     </div>
-    <img src="img/step-05.jpg" width="540" height="1200" loading="lazy" alt="The main screen for Drās, Kargil, Ladakh. Inside a compass: minus 15 degrees, partly cloudy, high minus 5, low minus 17. The compass with sun and moon markers on its ring. Under it: Sunrise 7:22 AM, 117 degrees east-southeast, and Moonrise 7:44 AM, 124 degrees southeast." />
+    <img src="img/step-05.jpg" width="540" height="1200" loading="lazy" alt="The main screen for Chicago at 12:33 PM local time. Inside a compass: 5 degrees, light drizzle, high 6, low 0. A glowing sun marker and a moon marker sit near south on the compass. Under it: Wind from west-northwest, 10 kilometres per hour; Sun 193 degrees south-southwest, 24 degrees up; Moon 172 degrees south, 20 degrees up." />
+  </section>
+
+  <section class="card" id="compass-symbols">
+    <h2>What the compass symbols mean</h2>
+    <p>Everything on the compass is worked out for the place you are looking at, at this moment.</p>
+    <ul class="legend">
+      <li><svg viewBox="0 0 60 60" role="img" aria-label="Sun marker with a warm glow"><defs><radialGradient id="g25519670"><stop offset=".45" stop-color="rgb(255,196,70)" stop-opacity=".9"/><stop offset="1" stop-color="rgb(255,196,70)" stop-opacity="0"/></radialGradient></defs><circle cx="30" cy="30" r="28" fill="url(#g25519670)" opacity="0.8"/><circle cx="30" cy="30" r="19" fill="rgba(8,16,40,.62)" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/><circle cx="30" cy="30" r="6.5" fill="#ffd25a"/><g stroke="#ffd25a" stroke-width="2.4" stroke-linecap="round"><line x1="30.0" y1="20.0" x2="30.0" y2="16.5"/><line x1="37.1" y1="22.9" x2="39.5" y2="20.5"/><line x1="40.0" y1="30.0" x2="43.5" y2="30.0"/><line x1="37.1" y1="37.1" x2="39.5" y2="39.5"/><line x1="30.0" y1="40.0" x2="30.0" y2="43.5"/><line x1="22.9" y1="37.1" x2="20.5" y2="39.5"/><line x1="20.0" y1="30.0" x2="16.5" y2="30.0"/><line x1="22.9" y1="22.9" x2="20.5" y2="20.5"/></g></svg><span><span class="t">Glowing sun</span>The sun is in the sky now, in that direction. The soft glow slowly grows and fades.</span></li>
+      <li><svg viewBox="0 0 60 60" role="img" aria-label="Moon marker with a pale glow"><defs><radialGradient id="g220230255"><stop offset=".45" stop-color="rgb(220,230,255)" stop-opacity=".9"/><stop offset="1" stop-color="rgb(220,230,255)" stop-opacity="0"/></radialGradient></defs><circle cx="30" cy="30" r="28" fill="url(#g220230255)" opacity="0.7"/><circle cx="30" cy="30" r="19" fill="rgba(8,16,40,.62)" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/><circle cx="30" cy="30" r="9.5" fill="#eef2fc"/><circle cx="21" cy="30" r="9.5" fill="#18213d"/></svg><span><span class="t">Glowing moon</span>The moon is in the sky now. The fuller the moon, the brighter its glow. The marker also shows its shape: the dark part is the unlit side.</span></li>
+      <li><svg viewBox="0 0 60 60" role="img" aria-label="Dotted sun marker"><circle cx="30" cy="30" r="19" fill="rgba(8,16,40,.35)" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-dasharray="4 3.5"/><g opacity=".55"><circle cx="30" cy="30" r="6.5" fill="#ffd25a"/><g stroke="#ffd25a" stroke-width="2.4" stroke-linecap="round"><line x1="30.0" y1="20.0" x2="30.0" y2="16.5"/><line x1="37.1" y1="22.9" x2="39.5" y2="20.5"/><line x1="40.0" y1="30.0" x2="43.5" y2="30.0"/><line x1="37.1" y1="37.1" x2="39.5" y2="39.5"/><line x1="30.0" y1="40.0" x2="30.0" y2="43.5"/><line x1="22.9" y1="37.1" x2="20.5" y2="39.5"/><line x1="20.0" y1="30.0" x2="16.5" y2="30.0"/><line x1="22.9" y1="22.9" x2="20.5" y2="20.5"/></g></g></svg><span><span class="t">Dotted sun or moon</span>It is below the horizon. The marker points to where it will rise next, and the line under the compass says when, for example <i>Sunrise 7:22 AM · 117° ESE</i>.</span></li>
+      <li><svg viewBox="0 0 60 60" role="img" aria-label="Dark moon marker"><circle cx="30" cy="30" r="19" fill="rgba(8,16,40,.62)" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/><circle cx="30" cy="30" r="9.5" fill="#eef2fc"/><circle cx="30" cy="30" r="9.5" fill="#18213d"/></svg><span><span class="t">Dark moon, "new moon"</span>Around new moon the moon is a dark disc you can't see, even when it is up, so it has no glow and the line under the compass ends with <i>· new moon</i>. At new moon the moon also rises and sets with the sun, so at night both markers can be dotted. A few days later the moon is up in the evening again.</span></li>
+      <li><svg viewBox="0 0 60 60" role="img" aria-label="Teal wind arrow"><path d="M30 46 21 14 30 19 39 14Z" fill="#6ff0e2" transform="rotate(180 30 30)"/></svg><span><span class="t">Teal arrow on the rim</span>The wind. It sits on the side the wind comes from and points the way it blows. Under the compass: <i>Wind from WNW, 10 km/h</i>.</span></li>
+      <li><svg viewBox="0 0 60 60" role="img" aria-label="Red north point"><path d="M30 8 37 30 30 26 23 30Z" fill="#ff7a7a"/><path d="M30 52 23 30 30 34 37 30Z" fill="rgba(255,255,255,.35)"/></svg><span><span class="t">Red N</span>North. With <b>My location</b> on, it is true north (towards the North Pole): the app corrects for the small difference from magnetic north where you are. Without your location it is magnetic north, which in India is within about 1° of true north. The number at the top, such as <i>3° N</i>, is the way the top of your phone is pointing.</span></li>
+    </ul>
+    <p class="tip">Reading the lines under the compass: <i>Sun 193° SSW · 24° up</i> means look towards south-southwest, about a quarter of the way up from the horizon (90° is straight overhead). When two markers point almost the same way, one moves inward so both stay visible, and a degree number under a marker is hidden so the marker keeps its exact place.</p>
   </section>
 
   <section class="card step" id="step-6">
@@ -285,6 +303,9 @@
       <li>Some phones stop apps in the background to save battery. If the app says <b>Your phone paused an alert</b>, tap <b class="ui">Fix</b> and allow WeatherPrecise to run in the background.</li>
       <li>Temperature alerts are checked every few hours while the temperature is far from your limit, and every 15 to 30 minutes as it gets close.</li>
     </ul>
+
+    <h3>Why is the sun or moon dotted on the compass?</h3>
+    <p>It is below the horizon right now; the dotted marker shows where it will rise. A glowing marker is in the sky now. See <a href="#compass-symbols">What the compass symbols mean</a>.</p>
 
     <h3>The compass asks me to move my phone in a figure 8.</h3>
     <p>Your phone's compass needs calibrating. Move the phone in a figure 8 in the air a few times. Keep it away from metal, magnets and magnetic cases. If the app says <b>Metal or a magnet nearby</b>, move away from it.</p>
